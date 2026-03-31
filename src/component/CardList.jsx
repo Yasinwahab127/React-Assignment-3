@@ -1,5 +1,5 @@
 import React from "react";
-import image from "../../public/1736617817873 (1).jpg";
+import image from "../../public/photo.jpeg";
 import Mobile from "../../public/Rectangle 1317.png";
 import Ux from "../../public/unsplash_E6Vo_4i-3Xg.png";
 import "../../src/index.css";
